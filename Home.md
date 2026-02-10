@@ -1,1 +1,1 @@
-Welcome to the Anish-Sir-s-Assignment wiki!
+Welcome to the Anish Sir's Assignment wiki!
